@@ -1,4 +1,4 @@
-<img src="assets/portfolio-banner.svg" alt="J. C. Glover | Infrastructure systems engineer and inventor" width="100%">
+<img src="assets/cymba-portfolio-banner.webp" alt="J. C. Glover, infrastructure systems engineer and inventor, beside the gold C.Y.M.B.A. lion and warthog emblem" width="100%">
 
 I bring 20+ years of enterprise IT experience to cloud migration, infrastructure diagnostics, and automation. My work spans Microsoft infrastructure, virtualization, and independent research into network identity.
 

@@ -2,6 +2,8 @@
 
 I bring 20+ years of enterprise IT experience to cloud migration, infrastructure diagnostics, and automation. My work spans Microsoft infrastructure, virtualization, and independent research into network identity.
 
+[Download résumé (PDF)](resume/JC-Glover-Resume.pdf)
+
 ![Estimated profile views](https://komarev.com/ghpvc/?username=Cymba-Solo&label=Profile%20views&color=176b5b&style=flat)
 
 ## Featured projects
